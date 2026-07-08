@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Local AI Research & Data Analysis Agent
 
 A tool-using AI agent built **from scratch in Python** — no LangChain, no framework — running entirely
@@ -79,3 +80,6 @@ toy demo.
 - [ ] Web search tool for live information retrieval
 - [ ] CSV file upload + analysis tool
 - [ ] Rebuild using LangGraph to compare framework vs. from-scratch approach
+=======
+# local-research-agent
+>>>>>>> 6ad8140ebd6d6b54a942af14fd66286950b64e33
